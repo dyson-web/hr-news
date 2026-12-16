@@ -505,6 +505,53 @@
   "heat": 0
  },
  {
+  "id": "aedcb8e98fa5ed0a",
+  "title": "エンゲージメントサービスの傾向と選び方──タイプ別の内容・費用相場・選定の視点",
+  "url": "https://jinjibu.jp/article/detl/service/2091/?arttop=new",
+  "source": "日本の人事部（記事）",
+  "category": "人事情報サイト",
+  "published": "2026-12-16T00:00+09:00",
+  "found_at": "2026-12-16T16:21+09:00",
+  "enrich_tries": 1,
+  "image": "https://img.jinjibu.jp/updir/kiji/TRD26-1216-01-thumb2.png",
+  "img_checked": true,
+  "desc": "エンゲージメントサービスの位置づけと見直しの理由、生成AIの影響、取り組みでつまずく壁、タイプ別の内容、導入の流れ、費用相場、自社に合う選び方を解説します。",
+  "read_min": 26,
+  "tags": [
+   "エンゲージメント",
+   "HRテック・AI",
+   "組織開発"
+  ],
+  "enriched_at": "2026-12-16T16:21+09:00",
+  "hb_hist": [
+   [
+    "2026-12-16T16:21+09:00",
+    0
+   ]
+  ],
+  "hb": 0,
+  "buzz": {
+   "d1": 0.0,
+   "d7": 0.0,
+   "d30": 0.0
+  },
+  "signals": {
+   "d1": {
+    "hb": 0,
+    "rank": null
+   },
+   "d7": {
+    "hb": 0,
+    "rank": null
+   },
+   "d30": {
+    "hb": 0,
+    "rank": null
+   }
+  },
+  "heat": 0
+ },
+ {
   "id": "aefab7463752135c",
   "title": "ティッピング・ポイント・リーダーシップ NY市警の改革者に学ぶ",
   "url": "https://dhbr.diamond.jp/articles/-/12356",
