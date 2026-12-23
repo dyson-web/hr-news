@@ -329,6 +329,53 @@
   "heat": 0
  },
  {
+  "id": "084553f909dfbfab",
+  "title": "仮想空間で会社を経営する――チームで失敗と検証を繰り返す「体験型研修」の価値",
+  "url": "https://jinjibu.jp/article/detl/tieup/4245/?arttop=new",
+  "source": "日本の人事部（記事）",
+  "category": "人事情報サイト",
+  "published": "2026-12-23T00:00+09:00",
+  "found_at": "2026-12-23T13:24+09:00",
+  "enrich_tries": 1,
+  "image": "https://img.jinjibu.jp/updir/kiji/TIP26-1223-01-thumb2.jpg",
+  "img_checked": true,
+  "desc": "座学では実務につながらない新人・若手研修の課題をどう解決するか。仮想の会社経営を体験できる「MonsoonSIM」と「Smart MBA」の知見をもとに、失敗と検証のサイクルによる行動変容や部門間連携、AI活用、研修効果の測定方法までを詳しく解説します。",
+  "read_min": 16,
+  "tags": [
+   "育成・研修",
+   "HRテック・AI",
+   "組織開発"
+  ],
+  "enriched_at": "2026-12-23T13:24+09:00",
+  "hb_hist": [
+   [
+    "2026-12-23T13:24+09:00",
+    0
+   ]
+  ],
+  "hb": 0,
+  "buzz": {
+   "d1": 0.0,
+   "d7": 0.0,
+   "d30": 0.0
+  },
+  "signals": {
+   "d1": {
+    "hb": 0,
+    "rank": null
+   },
+   "d7": {
+    "hb": 0,
+    "rank": null
+   },
+   "d30": {
+    "hb": 0,
+    "rank": null
+   }
+  },
+  "heat": 0
+ },
+ {
   "id": "e82cceace1445f41",
   "title": "求人を並べるだけならAIでいい。行き先を決めきれない人に、BUSHITSUのエージェントが負う「最後の責任」（後編）",
   "url": "https://hrog.net/interview/137654/",
