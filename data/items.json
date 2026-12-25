@@ -1,5 +1,99 @@
 [
  {
+  "id": "75b7e5920b49f15f",
+  "title": "2026年の締めくくり！「HR業界大忘年会」に潜入してみた",
+  "url": "https://hrog.net/interview/137735/",
+  "source": "HRog",
+  "category": "人事情報サイト",
+  "published": "2026-12-25T13:00+09:00",
+  "found_at": "2026-12-25T13:24+09:00",
+  "desc": "2026年12月16日（水）、住友不動産大崎ガーデンタワー9FのTUNNEL TOKYOにて、人材業界・HR関連事業に携わる約200名が集う「HR大忘年会＆交流会 2026」が開催されました。 「出会って、語って、202 ...",
+  "enrich_tries": 1,
+  "image": "https://hrog.net/wp-content/uploads/2026/12/ea9db9da96e8beb9e89fe2b6af152304-1024x538.png",
+  "img_checked": true,
+  "read_min": 4,
+  "tags": [
+   "採用",
+   "HRテック・AI",
+   "調査・データ"
+  ],
+  "enriched_at": "2026-12-25T13:24+09:00",
+  "hb_hist": [
+   [
+    "2026-12-25T13:24+09:00",
+    0
+   ]
+  ],
+  "hb": 0,
+  "buzz": {
+   "d1": 0.0,
+   "d7": 0.0,
+   "d30": 0.0
+  },
+  "signals": {
+   "d1": {
+    "hb": 0,
+    "rank": null
+   },
+   "d7": {
+    "hb": 0,
+    "rank": null
+   },
+   "d30": {
+    "hb": 0,
+    "rank": null
+   }
+  },
+  "heat": 0
+ },
+ {
+  "id": "c751eba16c547b0a",
+  "title": "50歳美大生がスタートアップに入社した話",
+  "url": "https://note.com/aotatsutomu/n/ne2f44e25de1b",
+  "source": "人事のへや",
+  "category": "コミュニティ",
+  "published": "2026-12-25T12:00+09:00",
+  "found_at": "2026-12-25T13:24+09:00",
+  "desc": "LINEを卒業し、美大受験のために浪人生活を始めたのが2023年4月のこと。 続きをみる",
+  "enrich_tries": 1,
+  "image": "https://assets.st-note.com/production/uploads/images/349511278/rectangle_large_type_2_a46ed256d449ddf76e54d4170eb85eab.png?fit=bounds&quality=85&width=1280",
+  "img_checked": true,
+  "read_min": 12,
+  "tags": [
+   "採用",
+   "キャリア",
+   "労務・法改正"
+  ],
+  "enriched_at": "2026-12-25T13:24+09:00",
+  "hb_hist": [
+   [
+    "2026-12-25T13:24+09:00",
+    0
+   ]
+  ],
+  "hb": 0,
+  "buzz": {
+   "d1": 0.0,
+   "d7": 0.0,
+   "d30": 0.0
+  },
+  "signals": {
+   "d1": {
+    "hb": 0,
+    "rank": null
+   },
+   "d7": {
+    "hb": 0,
+    "rank": null
+   },
+   "d30": {
+    "hb": 0,
+    "rank": null
+   }
+  },
+  "heat": 0
+ },
+ {
   "id": "796543cb8e77e0c8",
   "title": "新規開業実態調査、事業収入黒字が６割超 ＷＬＢの満足度が低い傾向",
   "url": "https://roukijp.jp/?p=22031",
@@ -1203,6 +1297,10 @@
    ],
    [
     "2026-12-24T16:22+09:00",
+    1
+   ],
+   [
+    "2026-12-25T13:24+09:00",
     1
    ]
   ],
@@ -39466,14 +39564,14 @@
   ],
   "hb": 0,
   "buzz": {
-   "d1": 32.0,
+   "d1": 28.0,
    "d7": 32.0,
    "d30": 36.0
   },
   "signals": {
    "d1": {
     "hb": 0,
-    "rank": 3
+    "rank": 4
    },
    "d7": {
     "hb": 0,
